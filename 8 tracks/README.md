@@ -68,10 +68,11 @@ One thing to watch: if you record on that tape without the pack, the firmware ma
 
 A playing tape recorded over USB with the USB TRACKS setting (live notes only so far, see version 29), MIDI control of tracks 5 to 8 (channels 5 to 8 should set their level, pan and mute), and the cassette and mini-disc tape styles with eight tracks. Importing a file onto `track_5.wav` to `track_8.wav` in disk mode is not supported: don't.
 
-## Versions 31 to 33
+## Versions 31 to 34
 
 - **31 and 33** make room for longer tapes, for packs that bring them: four tracks and twelve minutes ([disk mini max](https://github.com/Reverdy-Carrasco/disk-mini-max)), and two tracks and twenty-four minutes ([mixtape](https://github.com/Reverdy-Carrasco/mixtape), which needs `disk mini max` too next to this pack). What is past six minutes is kept where tracks 5 to 8 are on a STUDIO 8-TRACK tape. Without such a pack nothing changes.
 - **32** fixes a copy of a tape (shift + NEW): tracks 5 to 8 keep their levels and pans. They went back to 99 and centre.
+- **34** fixes those longer tapes: with 31 to 33, what was recorded past six minutes also played over the first six, as if it were on tracks 5 to 8, and no mute stopped it. Only the playback was wrong, never the tape. Nothing changes on other tapes.
 
 With 29 or older, don't open or record on one of those longer tapes: it takes the same room for tracks 5 to 8.
 

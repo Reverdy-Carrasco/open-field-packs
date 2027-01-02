@@ -1,6 +1,14 @@
 {
   "changes": [
     {
+      "version": 34,
+      "date": "2027-01-02",
+      "items": [
+        "Fixed: on a MIXTAPE or a twelve-minute DISK MINI, what is past six minutes also played over the first six, whatever was muted.",
+        "Your tapes are intact: only the playback was wrong."
+      ]
+    },
+    {
       "version": 33,
       "date": "2027-01-02",
       "items": [

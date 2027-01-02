@@ -533,6 +533,7 @@ extern "C" int op1f_chunks_service(int flush_only, int loop_a, int loop_b) {
             for (u32 track = 0; track < tracks; ++track) {
                 unsigned char* data = slot->data + track * CHUNK_BYTES;
                 if (track < STOCK_TRACKS) stock_read(track, logical, data);
+                else if (op1f_long_now) zero_chunk(data);           // R94, version 34: the tables beside hold what is past six minutes, not tracks 5-8
                 else ext_read(track, logical, data);
             }
             op1f_io_reload_cycles += cycles() - before;

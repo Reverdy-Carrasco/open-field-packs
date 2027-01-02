@@ -74,6 +74,10 @@ Go down **SYSTEM** to **USB TRACKS**, under the unit's own **USB MODE**. It pick
 
 > One thing to watch: if you record on that tape without the pack, the firmware may reuse tape that tracks 5 to 8 were using. When the pack is back, those parts of 5 to 8 play silence. Tracks 1 to 4 are never touched.
 
+## Version 34
+
+Fixed: on the longer tapes of `disk mini max` and `mixtape`, what was recorded past six minutes also played over the first six, whatever was muted. Your tapes are intact: only the playback was wrong.
+
 ## Version 33
 
 New: room for the longer tapes of the packs `disk mini max` (twelve minutes) and `mixtape` (twenty-four minutes). Nothing changes without them.
